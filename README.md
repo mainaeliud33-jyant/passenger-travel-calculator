@@ -14,27 +14,17 @@ A real-time interactive Python tool that calculates realistic distances, estimat
 
 2. Installation
 
-   git clone [https://github.com
-   cd passenger-travel-calculator]
+   git clone [https://github.com/mainaeliud33-jyant/passenger-travel-calculator.git
+cd passenger-travel-calculator]
 
-pip install requests
+
+   pip install requests streamlit
+
 
 3. Run the tool in your terminal:
-   ``python "day3 exercise.py"
+   ``streamlit run "day3 exercise.py"
    ```
 4. Example Usage
-=========================================
-  PASSENGER ROUTE & FARE CALCULATOR  
-=========================================
-
-Enter origin (city name OR 'lat, lon'): kisumu
-Enter destination (city name OR 'lat, lon'): nairobi
-Select transport mode (Bus / Car / Flight): bus
-Enter number of passengers: 1
-Enter travel class (Economy / First): economy
-Target currency code (e.g., KES, EUR, GBP, USD): kes
-
-Fetching live coordinates and routing data...
 
 -----------------------------------------
  LIVE TRANSIT ESTIMATE (BUS)
@@ -47,12 +37,12 @@ Fetching live coordinates and routing data...
  Fair Cost (USD)  : $14.12 USD
  Converted Cost   : 1,838.57 KES
 -----------------------------------------
-Saved live report to route_-0.1029109_-1.2890006_profile.json
+
 
 
 
 ##  Project composition
 * **User Input:** Dynamically takes 2 city, passenger headcount, class, travel mode,and currency.
 * **Three APIs Connected:** Combines OpenStreetMap (Geocoding), Project OSRM, and Frankfurter (Currency Exchange).
-* **File Output:** Saves the combined results neatly into a local `.json` file.
+* **File Output:** get results neatly on streanlit dashboard that you can share or print.
 * **Error Handling:** Gracefully handles missing locations or network connection drops.
