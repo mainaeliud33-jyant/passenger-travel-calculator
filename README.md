@@ -1,6 +1,6 @@
 # Passenger multi-cities Travel Calculator 
 
-A real-time interactive Python tool that calculates realistic distances, estimates travel time to take, and passagers fare betweeen two cities or gps-coordinate converted to your preferred grobal currency.
+A real-time interactive Python tool that calculates realistic distances, estimates travel time to take, and passagers fare between two cities or gps-coordinate converted to your preferred grobal currency.
 
 **No API keys required.**
 
@@ -14,8 +14,9 @@ A real-time interactive Python tool that calculates realistic distances, estimat
 
 2. Installation
 
-   git clone [https://github.com/mainaeliud33-jyant/passenger-travel-calculator].git
-   cd passenger-travel-calculator
+   git clone [https://github.com
+   cd passenger-travel-calculator]
+
 pip install requests
 
 3. Run the tool in your terminal:
